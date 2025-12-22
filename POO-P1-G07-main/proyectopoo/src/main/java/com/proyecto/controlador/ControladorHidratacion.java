@@ -24,6 +24,12 @@ public class ControladorHidratacion {
         this.sc = sc;
         this.vista = new VistaHidratación(this, sc);
     }
+
+    public ControladorHidratacion(){
+        this.metaDiaria = 2500;
+        this.sc = null;
+        this.vista = null;
+    }
     //getters and setters
     public double getMetaDiaria() {
         return metaDiaria;
@@ -117,6 +123,10 @@ public class ControladorHidratacion {
     
     //
     public void iniciarHidratacion(){
+        if (vista == null || sc == null) {
+            System.out.println("No hay interfaz de consola disponible para hidratación.");
+            return;
+        }
         //creamos un objeto de tipo Controlador para enviarlos como parámetro a la vista, pero no se lo va a usar en el main
         //Creamos un objeto de tipo Vista para que el main lo use
         int opcion = 0;
