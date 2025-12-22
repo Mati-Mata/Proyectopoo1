@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">Proyectopoo</string>
+    <string name="app_subtitle">Panel visual basado en el modelo y controladores</string>
+    <string name="section_actividades">Actividades</string>
+    <string name="section_hidratacion">Hidratación</string>
+    <string name="section_sostenibilidad">Acciones sostenibles</string>
+    <string name="action_add_hidratacion">+250 ml</string>
+    <string name="action_add_accion">Agregar acción</string>
 </resources>
